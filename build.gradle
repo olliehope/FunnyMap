@@ -50,7 +50,7 @@ dependencies {
     implementation "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
 
 	testImplementation platform("org.junit:junit-bom:5.10.2")
-	testImplementation "org.jetbrains.kotlin:kotlin-test-junit5:2.4.20"
+	testImplementation "org.jetbrains.kotlin:kotlin-test-junit5:2.5.0"
 	testImplementation "org.junit.jupiter:junit-jupiter"
 	testRuntimeOnly "org.junit.platform:junit-platform-launcher"
 }
